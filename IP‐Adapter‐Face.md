@@ -29,5 +29,5 @@ We mainly consider two image encoders:
 
 In addition, we also tried to use DINO. Our preliminary experiments were better than CLIP, but we did not release a specific model.
 
-
+## Training hyperparameters
 
