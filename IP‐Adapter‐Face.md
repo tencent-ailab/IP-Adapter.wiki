@@ -32,4 +32,4 @@ In addition, we also tried to use DINO. Our preliminary experiments were better 
 ## Training hyperparameters
 We use the same training strategy as IP-Adapter:
 - SD 1.5: 512x512, batch size = 8*8, lr = 1e-4 (using 8xV100s with 32GB)
-
+- SDXL: 1) 512x512, batch size = 8*8, lr = 1e-4; 2) 1024x1024 (or multi scale), batch size = 4*8, lr=1e-5 (also use noise offset)
