@@ -24,6 +24,6 @@ During the training process, we only used horizontal flipping, but in later vers
 
 ## Image Encoder
 We mainly consider two image encoders:
-- CLIP image encoder: here we OpenCLIP ViT-H, CLIP image embeddings are good for face structure;
-- Face 
+- CLIP image encoder: here we use OpenCLIP ViT-H, CLIP image embeddings are good for face structure;
+- Face recognition model: here we use arcface model from insightface, the normed ID embedding is good for ID similarity).
 
