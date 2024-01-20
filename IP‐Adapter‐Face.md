@@ -37,3 +37,5 @@ We use the same training strategy as IP-Adapter:
 ## Model Cards
 ### IP-Adapter-Plus-Face
 The model is same as ip-adapter-plus model, but use cropped face image as condition. Here, we use a Q-Former (16 tokens) to extract face features from CLIP image embeddings. 
+### IP-Adapter-Full-Face
+
