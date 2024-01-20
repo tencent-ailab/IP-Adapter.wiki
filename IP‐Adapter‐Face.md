@@ -30,4 +30,6 @@ We mainly consider two image encoders:
 In addition, we also tried to use DINO. Our preliminary experiments were better than CLIP, but we did not release a specific model.
 
 ## Training hyperparameters
+We use the same training strategy as IP-Adapter:
+- SD 1.5: 512x512, batch size = 8*8, lr = 1e-4 (using 8xV100s with 32GB)
 
