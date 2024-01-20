@@ -46,6 +46,8 @@ We found that using only ID embedding, the model generation results were unstabl
 ### IP-Adapter-FaceID-Plus-V2
 As discussed before, CLIP embedding is easier to learn than ID embedding, so IP-Adapter-FaceID-Plus prefers CLIP embedding, which makes the model less editable. So in the V2 version, we slightly modified the structure and turned it into a shortcut structure: ID embedding + CLIP embedding (use Q-Former). At the same time, during the training process, we dropped 50% of the CLIP embedding. Specifically, we used drop path training strategy.
 
+## future work
+
 
 
 
