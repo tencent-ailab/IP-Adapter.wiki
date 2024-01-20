@@ -18,3 +18,5 @@ faces = app.get(img)
 norm_face = face_align.norm_crop(img, landmark=faces[0].kps, image_size=224)
 
 ```
+Initially we did not segment the face, but later we found that segmenting the face (removing the background) would reduce the dependence on the background.
+
