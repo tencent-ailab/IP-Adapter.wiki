@@ -22,3 +22,8 @@ Initially we did not segment the face, but later we found that segmenting the fa
 
 During the training process, we only used horizontal flipping, but in later versions we used stronger data augmentation (such as color transformation, etc.)
 
+## Image Encoder
+We mainly consider two image encoders:
+- CLIP image encoder: here we OpenCLIP ViT-H, CLIP image embeddings are good for face structure;
+- Face 
+
