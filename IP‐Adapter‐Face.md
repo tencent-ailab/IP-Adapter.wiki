@@ -44,7 +44,7 @@ We use face ID embedding from a face recognition model instead of CLIP image emb
 ### IP-Adapter-FaceID-Plus
 We found that using only ID embedding, the model generation results were unstable, for example, they were greatly affected by prompts, so we combined ID embedding and CLIP embedding. Specifically, we use ID embedding as the query for Q-Former. 
 ### IP-Adapter-FaceID-Plus-V2
-
+As discussed before, CLIP embedding is easier to learn than ID embedding, so IP-Adapter-FaceID-Plus prefers CLIP embedding, which makes the model less editable. 
 
 
 
