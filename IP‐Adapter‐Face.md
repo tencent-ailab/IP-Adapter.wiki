@@ -40,7 +40,7 @@ The model is same as ip-adapter-plus model, but use cropped face image as condit
 ### IP-Adapter-Full-Face
 We found that 16 tokens are not enough to learn the face structure, so in this version we directly use an MLP to map CLIP image embeddings into new features as input to the IP-Adapter. Therefore, this model is a little better than plus-face.
 ### IP-Adapter-FaceID
-We use face ID embedding from a face recognition model instead of CLIP image embedding, additionally, we use LoRA to improve ID consistency. Hence, IP-Adapter-FaceID = a IP-Adapter model + a LoRA.
+We use face ID embedding from a face recognition model instead of CLIP image embedding, additionally, we use LoRA to improve ID consistency. Hence, IP-Adapter-FaceID = a IP-Adapter model + a LoRA. Why use LoRA? Because we found that ID embedding is not as easy to learn as CLIP embedding, and adding LoRA can improve the learning effect. If only portrait photos are used for training, ID embedding is relatively easy to learn, so we get IP-Adapter-FaceID-Portrait.
 
 
 
