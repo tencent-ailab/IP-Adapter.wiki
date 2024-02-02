@@ -25,7 +25,7 @@ During the training process, we only used horizontal flipping, but in later vers
 ## Image Encoder
 We mainly consider two image encoders:
 - CLIP image encoder: here we use OpenCLIP ViT-H, CLIP image embeddings are good for face structure;
-- Face recognition model: here we use arcface model from insightface, the normed ID embedding is good for ID similarity. (Note that normalized embedding is required here. In our earliest experiments, we used non-normalized embedding, and the effect was not good. This is also the reason why the FaceID model was launched relatively late.)
+- Face recognition model: here we use arcface model from insightface, the normed ID embedding is good for ID similarity. (Note that normalized embedding is required here. In our earliest experiments, we do some wrong experiments. This is also the reason why the FaceID model was launched relatively late.)
 
 In addition, we also tried to use DINO. Our preliminary experiments were better than CLIP, but we did not release a specific model.
 
